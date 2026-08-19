@@ -1,7 +1,3 @@
-# vendor driver packages, obtained separately
-Driver/
-!Driver/README.txt
-
 # runtime logs
 *.log
 
