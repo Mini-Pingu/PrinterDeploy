@@ -1,0 +1,49 @@
+{
+  "_build": "20260818-2005",
+
+  "PrinterIP": "172.26.122.216",
+  "PrinterName": "MPU-A302-HP-M404",
+
+  "DriverFolder": "Driver",
+  "DriverPackage": "HP-ip-upd-pcl6-x64-6.7.0.23989",
+  "DriverName": "",
+  "DriverNameMatch": "PCL 6",
+  "InfFile": "",
+
+  "StrictLocal": true,
+  "PrinterClassInfOnly": true,
+  "ForceStage": false,
+  "ReplaceForeignDriver": false,
+
+  "PortName": "",
+  "TcpPort": 9100,
+  "Protocol": "RAW",
+  "LprQueueName": "lp",
+
+  "SetDefault": true,
+  "DisableSnmp": false,
+  "FailIfUnreachable": false,
+
+  "LogFolder": "",
+
+  "_help_PrinterIP": "REQUIRED. IP address of the printer.",
+  "_help_PrinterName": "REQUIRED. Queue name the user will see. Cannot contain backslash comma or exclamation mark.",
+  "_help_DriverFolder": "Root folder holding one sub-folder per vendor driver package, relative to this json. Keep the original vendor folder names.",
+  "_help_DriverPackage": "Sub-folder under DriverFolder to use, e.g. HP-ip-upd-pcl6-x64-6.7.0.23989. Wildcards allowed. Empty or unmatched falls back to the only package present.",
+  "_help_DriverName": "Leave empty. The model name is read from the selected package INF.",
+  "_help_DriverNameMatch": "Preference filter when the INF declares several models, e.g. PCL 6 or PS or V4. Matching names are tried first, the rest are kept as backup.",
+  "_help_InfFile": "Optional. Pin one INF relative to the Driver root, e.g. HP-ip-upd-pcl6-x64-6.7.0.23989\\hpcu225u.inf",
+  "_help_StrictLocal": "true = the driver MUST come from the selected local package. No fallback to an existing driver, no Windows Update. Fails with exit 4 instead.",
+  "_help_PrinterClassInfOnly": "true = prefer INF files whose class is Printer, ignoring bus and port-monitor INF files in the same package.",
+  "_help_ForceStage": "true = run pnputil even when the package is already in the DriverStore.",
+  "_help_ReplaceForeignDriver": "true = unregister a same-named driver from another package, then re-register from the local one. Skipped when queues still use it.",
+  "_help_PortName": "Empty = use the IP itself as the port name.",
+  "_help_TcpPort": "RAW printing port, normally 9100.",
+  "_help_Protocol": "RAW or LPR. LPR probes port 515 and uses LprQueueName.",
+  "_help_SetDefault": "true = set as default printer for the user running the script. Skipped under SYSTEM.",
+  "_help_DisableSnmp": "true = disable SNMP status polling on the port.",
+  "_help_FailIfUnreachable": "true = abort with exit 3 when the printer does not answer.",
+  "_help_LogFolder": "Empty = write the log into the same folder as the script.",
+  "_help_troubleshooting": "If discovery reports 0 packages, run the launcher with /diagnose to see every folder, every INF and the exact parse result per INF.",
+  "_help_encoding": "Keep this file ASCII only."
+}
